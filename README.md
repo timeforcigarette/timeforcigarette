@@ -46,7 +46,11 @@ RU: Я нᴇ ᴨᴩᴏᴛиʙ ᴏбщᴇния, ᴇᴄᴧи ʙы нᴇ ᴄᴧи�
 </table>
 
 <div align="center">
-<img src="https://i.ibb.co/Cp8pYnns/6-EE53871-4-ACB-4-F94-8699-0501-DB26-C623.jpg#koens" width="100%" alt="koens_divider">
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31lbom4lwlrbfpivxkqyhlusznue&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31lbom4lwlrbfpivxkqyhlusznue&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=true&bar_color=ffffff&bar_color_cover=false">
+  </a>
+</p>
 </div>
 
 <table width="100%">
